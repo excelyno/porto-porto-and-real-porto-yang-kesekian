@@ -1,0 +1,423 @@
+{
+"total": 104,
+"ikan": 14,
+"live": 9,
+"langs": [
+[
+"JavaScript",
+22
+],
+[
+"HTML",
+16
+],
+[
+"Python",
+11
+],
+[
+"TypeScript",
+7
+],
+[
+"PHP",
+6
+],
+[
+"C#",
+6
+]
+],
+"descs": [
+{
+"n": "Agromesh",
+"d": "project akhir algoritma pemrograman semester 2 informatika",
+"u": "https://github.com/excelyno/Agromesh"
+},
+{
+"n": "Aktivitas-github",
+"d": "ikan",
+"u": "https://github.com/excelyno/Aktivitas-github"
+},
+{
+"n": "aplikasi-desa",
+"d": "ikan",
+"u": "https://github.com/excelyno/aplikasi-desa"
+},
+{
+"n": "aplikasi-desa-hiu",
+"d": "excel",
+"u": "https://github.com/excelyno/aplikasi-desa-hiu"
+},
+{
+"n": "AppConsult",
+"d": "ikanhiu",
+"u": "https://github.com/excelyno/AppConsult"
+},
+{
+"n": "aws-ansible-github-action",
+"d": "membuat otomatisasi untuk ec2",
+"u": "https://github.com/excelyno/aws-ansible-github-action"
+},
+{
+"n": "aws-s3-github-action",
+"d": "aws-s3-github-action",
+"u": "https://github.com/excelyno/aws-s3-github-action"
+},
+{
+"n": "A_252410103035_UTS",
+"d": "pweb",
+"u": "https://github.com/excelyno/A_252410103035_UTS"
+},
+{
+"n": "A_3035_Excelyno_Magenta_B_remedi",
+"d": "remidi cuy",
+"u": "https://github.com/excelyno/A_3035_Excelyno_Magenta_B_remedi"
+},
+{
+"n": "backend-playground",
+"d": "idk what is this actually but i need to learn it",
+"u": "https://github.com/excelyno/backend-playground"
+},
+{
+"n": "belajar-basis-data",
+"d": "we learn and conquer",
+"u": "https://github.com/excelyno/belajar-basis-data"
+},
+{
+"n": "belajar-terraform",
+"d": "belajar terraform hand on lab google cloud platform",
+"u": "https://github.com/excelyno/belajar-terraform"
+},
+{
+"n": "belajarPHP",
+"d": "kurang tahu",
+"u": "https://github.com/excelyno/belajarPHP"
+},
+{
+"n": "BM25-calculation",
+"d": "bismillah",
+"u": "https://github.com/excelyno/BM25-calculation"
+},
+{
+"n": "bunyikata-situs-pembelajaran-membaca-berbasis-structured-literacy-untuk-anak-disleksia",
+"d": "hackathon NITRO UMP 2026",
+"u": "https://github.com/excelyno/bunyikata-situs-pembelajaran-membaca-berbasis-structured-literacy-untuk-anak-disleksia"
+},
+{
+"n": "Capstone-Project",
+"d": "create my \"Resume\"",
+"u": "https://github.com/excelyno/Capstone-Project"
+},
+{
+"n": "check-khodam",
+"d": "check khodam anda sekarang!",
+"u": "https://github.com/excelyno/check-khodam"
+},
+{
+"n": "competitive-programming",
+"d": "learn about cpc",
+"u": "https://github.com/excelyno/competitive-programming"
+},
+{
+"n": "css-generator",
+"d": "css style generator",
+"u": "https://github.com/excelyno/css-generator"
+},
+{
+"n": "CTF-WriteUp",
+"d": "i create it for fun and learn it more effectively. care full and stay curios",
+"u": "https://github.com/excelyno/CTF-WriteUp"
+},
+{
+"n": "docker-compose-generator",
+"d": "ikan",
+"u": "https://github.com/excelyno/docker-compose-generator"
+},
+{
+"n": "excelyno.github.io",
+"d": "portofolio excel",
+"u": "https://github.com/excelyno/excelyno.github.io"
+},
+{
+"n": "face-tracking",
+"d": "kepala bro",
+"u": "https://github.com/excelyno/face-tracking"
+},
+{
+"n": "from-ERD-DBDIAGRAM-to-Laravel-Migrate-format",
+"d": "saya malas jadi saya buat ini",
+"u": "https://github.com/excelyno/from-ERD-DBDIAGRAM-to-Laravel-Migrate-format"
+},
+{
+"n": "FULLSTACK-MERN-template-eccomerce",
+"d": "template untuk aplikasi eccomerce dengan tech stack MERN",
+"u": "https://github.com/excelyno/FULLSTACK-MERN-template-eccomerce"
+},
+{
+"n": "functionalProgramming",
+"d": "gitudah",
+"u": "https://github.com/excelyno/functionalProgramming"
+},
+{
+"n": "GitOps-Class",
+"d": "Mari kita belajar Gitops",
+"u": "https://github.com/excelyno/GitOps-Class"
+},
+{
+"n": "hook",
+"d": "hook the flag btw",
+"u": "https://github.com/excelyno/hook"
+},
+{
+"n": "hook-flag",
+"d": "ikan",
+"u": "https://github.com/excelyno/hook-flag"
+},
+{
+"n": "ikan-hitam",
+"d": "kita mencoba membuat aplikasi menggunakan node js",
+"u": "https://github.com/excelyno/ikan-hitam"
+},
+{
+"n": "ikan-hiu",
+"d": "mencoba membuat web aplication secara rill time",
+"u": "https://github.com/excelyno/ikan-hiu"
+},
+{
+"n": "invers-calc",
+"d": "ya gitu dah",
+"u": "https://github.com/excelyno/invers-calc"
+},
+{
+"n": "Jwt-node-js",
+"d": "membuat aplikasi node js( berfokus pada jwt login form)",
+"u": "https://github.com/excelyno/Jwt-node-js"
+},
+{
+"n": "kalkulator-Himpunan-duar",
+"d": "ikan hiu dimakan jdi hiu",
+"u": "https://github.com/excelyno/kalkulator-Himpunan-duar"
+},
+{
+"n": "Kalkulator-ikan",
+"d": "Ini adalah kalkulator ikan yang bahkan anak sd bisa membuatnya",
+"u": "https://github.com/excelyno/Kalkulator-ikan"
+},
+{
+"n": "kalkulator-invers",
+"d": "ya gitu dah",
+"u": "https://github.com/excelyno/kalkulator-invers"
+},
+{
+"n": "kalkulator-lingkaran",
+"d": "membuat aplikasi web kalkulator simple dengan javascript",
+"u": "https://github.com/excelyno/kalkulator-lingkaran"
+},
+{
+"n": "kalkulator-matriks",
+"d": "membuat kalkulator sederhana untuk matriks menggunakan py",
+"u": "https://github.com/excelyno/kalkulator-matriks"
+},
+{
+"n": "kalkulator-matriks-javascript",
+"d": "kalkulator yang lebih komplex",
+"u": "https://github.com/excelyno/kalkulator-matriks-javascript"
+},
+{
+"n": "KompasIdeologisIndonesia",
+"d": "web yang menjelaskan konsep pancasila",
+"u": "https://github.com/excelyno/KompasIdeologisIndonesia"
+},
+{
+"n": "lirik-lagu",
+"d": "gabut",
+"u": "https://github.com/excelyno/lirik-lagu"
+},
+{
+"n": "paiting-hand-tracking",
+"d": "ikanhiu",
+"u": "https://github.com/excelyno/paiting-hand-tracking"
+},
+{
+"n": "percobaanGameGrafkomPBO",
+"d": "mencoba doang ini bang",
+"u": "https://github.com/excelyno/percobaanGameGrafkomPBO"
+},
+{
+"n": "Performance-Monitoring",
+"d": "sedikit dari sedikit untuk memonitoring performance server anda",
+"u": "https://github.com/excelyno/Performance-Monitoring"
+},
+{
+"n": "portofolio",
+"d": "portofolio excel",
+"u": "https://github.com/excelyno/portofolio"
+},
+{
+"n": "prediksi-saham",
+"d": "ikan",
+"u": "https://github.com/excelyno/prediksi-saham"
+},
+{
+"n": "project-apaannjir",
+"d": "mari kita lihat",
+"u": "https://github.com/excelyno/project-apaannjir"
+},
+{
+"n": "proto-1",
+"d": "prototype 1 consult online",
+"u": "https://github.com/excelyno/proto-1"
+},
+{
+"n": "prototype-1",
+"d": "proto for web online consult",
+"u": "https://github.com/excelyno/prototype-1"
+},
+{
+"n": "Pweb-UAS",
+"d": "Kelompok :",
+"u": "https://github.com/excelyno/Pweb-UAS"
+},
+{
+"n": "recruitment-app",
+"d": "aplikasi rekrut",
+"u": "https://github.com/excelyno/recruitment-app"
+},
+{
+"n": "RuangJujur",
+"d": "sebuah web site untuk rehabilitas dan teman chat",
+"u": "https://github.com/excelyno/RuangJujur"
+},
+{
+"n": "siakad-desa",
+"d": "siakad desa typescript (next.js + typescript)",
+"u": "https://github.com/excelyno/siakad-desa"
+},
+{
+"n": "Simple-Data-Dashboard",
+"d": "Membuat simpel penampil data menggunakan python",
+"u": "https://github.com/excelyno/Simple-Data-Dashboard"
+},
+{
+"n": "Simple-Docker-NodeJs",
+"d": "mendeploy aplikasi NodeJs menggunakan docker swarm",
+"u": "https://github.com/excelyno/Simple-Docker-NodeJs"
+},
+{
+"n": "simple-hand-tracking",
+"d": "simple",
+"u": "https://github.com/excelyno/simple-hand-tracking"
+},
+{
+"n": "Simple-Password-Generator",
+"d": "Membuat aplikasi simple password generator",
+"u": "https://github.com/excelyno/Simple-Password-Generator"
+},
+{
+"n": "simple-word-count",
+"d": "Penghitung kata simpel",
+"u": "https://github.com/excelyno/simple-word-count"
+},
+{
+"n": "skills-github-pages",
+"d": "My clone repository",
+"u": "https://github.com/excelyno/skills-github-pages"
+},
+{
+"n": "smart-dashboard-agritech",
+"d": "aplikasi monitoring guna pertanian cerdas",
+"u": "https://github.com/excelyno/smart-dashboard-agritech"
+},
+{
+"n": "SPL-Calculator",
+"d": "hiu",
+"u": "https://github.com/excelyno/SPL-Calculator"
+},
+{
+"n": "Tandur-Grafika-Computer-",
+"d": "sok keren cuy, anjayyyyyyyyyyyyyyyyyyyyyyyyyyyyyy",
+"u": "https://github.com/excelyno/Tandur-Grafika-Computer-"
+},
+{
+"n": "task-app-berbasis-MERN-Stack",
+"d": "task app ini menggunakan MERN Stack",
+"u": "https://github.com/excelyno/task-app-berbasis-MERN-Stack"
+},
+{
+"n": "testForPython",
+"d": "testing doang",
+"u": "https://github.com/excelyno/testForPython"
+},
+{
+"n": "testing",
+"d": "test out",
+"u": "https://github.com/excelyno/testing"
+},
+{
+"n": "testing-init-setup-github-windows",
+"d": "ikan",
+"u": "https://github.com/excelyno/testing-init-setup-github-windows"
+},
+{
+"n": "To-Do-List",
+"d": "aplikasi sederhana untuk to do list",
+"u": "https://github.com/excelyno/To-Do-List"
+},
+{
+"n": "uts-Pweb",
+"d": "coba2 bang.",
+"u": "https://github.com/excelyno/uts-Pweb"
+},
+{
+"n": "web-agromesh",
+"d": "gunakan web site ini untuk generate data yang diperlukan agromesh",
+"u": "https://github.com/excelyno/web-agromesh"
+},
+{
+"n": "web-belajar-pelabelan-graf",
+"d": "ikan",
+"u": "https://github.com/excelyno/web-belajar-pelabelan-graf"
+},
+{
+"n": "web-belajar-struktur-data-array",
+"d": "smoga berguna bg",
+"u": "https://github.com/excelyno/web-belajar-struktur-data-array"
+},
+{
+"n": "web-gatau-buat-apa",
+"d": "hewhhwehehwew",
+"u": "https://github.com/excelyno/web-gatau-buat-apa"
+},
+{
+"n": "web-islam",
+"d": "tugas kuliah?",
+"u": "https://github.com/excelyno/web-islam"
+},
+{
+"n": "web-percobaan-agromash",
+"d": "kurang lebih seperti itu",
+"u": "https://github.com/excelyno/web-percobaan-agromash"
+},
+{
+"n": "website",
+"d": "ikan",
+"u": "https://github.com/excelyno/website"
+},
+{
+"n": "website-ddl-dml-queri",
+"d": "belajar itu murah. yg mahal niatnya",
+"u": "https://github.com/excelyno/website-ddl-dml-queri"
+},
+{
+"n": "website-sorting-algorithm-visual",
+"d": "ikanhiu",
+"u": "https://github.com/excelyno/website-sorting-algorithm-visual"
+},
+{
+"n": "write-up-gajelas-picoctf",
+"d": "ya saya gajelas wkkwkwkw",
+"u": "https://github.com/excelyno/write-up-gajelas-picoctf"
+}
+]
+}

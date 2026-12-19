@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>excelyno — software dari hal-hal yang tidak masuk akal</title>
+  <meta name="description" content="Portofolio Excelyno Magenta: aplikasi Flutter, notebook Rust/Tauri, BISINDO jadi suara, 104 repo GitHub, dan satu blob yang tidak bisa diam." />
+  <meta name="theme-color" content="#ff5b2e" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 20C145 18 182 52 180 100S146 182 100 180 20 146 22 100 56 22 100 20Z' fill='%2315130f'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/src/fonts/font.css" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <a class="skip" href="#karya">Langsung ke karya</a>
+
+  <!-- Maskot. Hiasan saja: semua isinya juga ada dalam teks. -->
+  <svg class="blob" id="blob" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+    <path id="blob-body" d="M100,20 C145,18 182,52 180,100 C178,148 146,182 100,180 C52,178 20,146 22,100 C24,54 56,22 100,20 Z" />
+    <g id="blob-eyes">
+      <ellipse cx="80" cy="96" rx="9" ry="12" />
+      <ellipse cx="120" cy="96" rx="9" ry="12" />
+    </g>
+    <path id="blob-mouth" d="M84,122 Q100,138 116,122" />
+    <ellipse id="blob-halo" cx="100" cy="-4" rx="46" ry="11" />
+  </svg>
+  <p class="bubble" id="bubble" aria-hidden="true"></p>
+
+  <div class="intro" id="intro" hidden>
+    <p class="sr">Sambutan singkat dari maskot.</p>
+    <button class="btn btn-small intro-skip" type="button" data-intro-skip>Lewati sambutan</button>
+  </div>
+
+  <header class="opening" id="atas">
+    <nav class="menu" aria-label="Utama">
+      <a href="#atas" rel="home" class="brand">excelyno</a>
+      <a href="#karya">Karya</a>
+      <a href="#indeks">Indeks</a>
+      <a href="#tur" data-ride>Tur</a>
+      <a href="#lab">Lab</a>
+      <a href="#kontak" data-ts-keep>Kontak</a>
+      <button class="btn btn-small" type="button" data-term aria-haspopup="dialog" aria-keyshortcuts="/ Control+K">Terminal <kbd>/</kbd></button>
+      <button class="btn btn-small" type="button" data-calm aria-pressed="false" hidden>Diamkan gerak</button>
+    </nav>
+
+    <h1 class="ts-title title">Aku bikin software dari hal-hal yang tidak masuk akal.</h1>
+    <p class="who">Aku Excelyno Magenta, mahasiswa Informatika di Jember. Teman begadangku yang bulat itu namanya Blop.</p>
+
+    <div class="pair">
+      <div class="side in">
+        <p class="tag">masukan</p>
+        <p class="mess">
+          <span>kopi</span> <span>bug</span> <span>3 tab StackOverflow</span> <span>ide jam 3 pagi</span> <span>laptop kentang</span>
+        </p>
+      </div>
+      <div class="seam" data-dock="hero" aria-hidden="true"><svg viewBox="0 0 200 200" class="still"><path data-shape="blob" /></svg></div>
+      <div class="side out">
+        <p class="tag">keluaran</p>
+        <p class="result">aplikasi yang jalan. <em>biasanya.</em></p>
+      </div>
+    </div>
+
+    <div class="actions">
+      <a class="btn btn-solid" href="#karya" data-magnet>Lihat karya</a>
+      <a class="btn" href="#kontak" data-magnet>Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="works" id="karya" aria-labelledby="h-works">
+      <h2 class="works-head" id="h-works">Karya <span class="count" aria-hidden="true"><span data-work-index>1</span>/5</span></h2>
+
+      <article class="work" id="kerjo" aria-labelledby="n-kerjo" data-shape="kerjo" data-bg="#f29a3a" style="--bg-work:#f29a3a">
+        <div class="side in"><p class="tag">masukan</p><p class="big">Kalibrr, Dealls, Jobicy, Remotive, dan channel Telegram.</p></div>
+        <div class="seam" aria-hidden="true"><svg viewBox="0 0 200 200" class="still"><path data-shape="kerjo" /></svg></div>
+        <div class="side out"><p class="tag">keluaran</p><h3 class="ts-title name" id="n-kerjo">Kerjo</h3><p class="big">Satu daftar lowongan IT di HP, dijaga kucing oranye bernama Jo.</p><p class="meta">Flutter · Android · scraping di perangkat</p></div>
+      </article>
+
+      <article class="work" id="nodus" aria-labelledby="n-nodus" data-shape="nodus" data-bg="#c4cfd9" style="--bg-work:#c4cfd9">
+        <div class="side in"><p class="tag">masukan</p><p class="big">Catatan riset yang tercecer di dua belas tempat.</p></div>
+        <div class="seam" aria-hidden="true"><svg viewBox="0 0 200 200" class="still"><path data-shape="nodus" /></svg></div>
+        <div class="side out"><p class="tag">keluaran</p><h3 class="ts-title name" id="n-nodus">Nodus</h3><p class="big">Notebook riset lokal mirip Notion. AI-ku bisa ikut menulis di sana lewat MCP.</p><p class="meta">Rust · Tauri · SQLite</p></div>
+      </article>
+
+      <article class="work" id="bisindo" aria-labelledby="n-bisindo" data-shape="hand" data-bg="#9fd6c2" style="--bg-work:#9fd6c2">
+        <div class="side in"><p class="tag">masukan</p><p class="big">Isyarat BISINDO di depan webcam.</p></div>
+        <div class="seam" aria-hidden="true"><svg viewBox="0 0 200 200" class="still"><path data-shape="hand" /></svg></div>
+        <div class="side out"><p class="tag">keluaran</p><h3 class="ts-title name" id="n-bisindo">bisindo-live</h3><p class="big">Suara. Sekitar 24 ms dari keputusan sampai speaker.</p><p class="meta">Python · MediaPipe · PySide6 · untuk lomba</p></div>
+      </article>
+
+      <article class="work" id="tandur" aria-labelledby="n-tandur" data-shape="sprout" data-bg="#bcd56e" style="--bg-work:#bcd56e">
+        <div class="side in"><p class="tag">masukan</p><p class="big">Python, OpenGL, NumPy, dan utang 6.000 keping.</p></div>
+        <div class="seam" aria-hidden="true"><svg viewBox="0 0 200 200" class="still"><path data-shape="sprout" /></svg></div>
+        <div class="side out"><p class="tag">keluaran</p><h3 class="ts-title name" id="n-tandur">Tandur</h3><p class="big">Game farming isometrik pixel art. Semua sprite-nya dibangkitkan dari kode.</p><p class="meta">Python 3.11 · GLFW · PyOpenGL</p></div>
+      </article>
+
+      <article class="work" id="tuntas" aria-labelledby="n-tuntas" data-shape="megaphone" data-bg="#f1c84b" style="--bg-work:#f1c84b">
+        <div class="side in"><p class="tag">masukan</p><p class="big">Unggahan dan aduan warga, foto, sampai video.</p></div>
+        <div class="seam" aria-hidden="true"><svg viewBox="0 0 200 200" class="still"><path data-shape="megaphone" /></svg></div>
+        <div class="side out"><p class="tag">keluaran</p><h3 class="ts-title name" id="n-tuntas">tuntas-laporan</h3><p class="big">Isu yang terkumpul rapi di peta kecamatan Jember.</p><p class="meta">Laravel · MapLibre · hackathon Techcompfest</p></div>
+      </article>
+    </section>
+
+    <div class="journey">
+      <div class="flight" aria-hidden="true"></div>
+    <section class="index" id="indeks" aria-labelledby="h-index">
+      <div class="index-head">
+        <h2 class="ts-title" id="h-index">Daftar proyek</h2>
+        <a href="#tur" class="ride" data-ride>Ke rak eksperimen ↓</a>
+      </div>
+      <ul class="rows">
+        <li data-halo><a href="#kerjo" data-goto="0">Kerjo</a><span>Pencari lowongan IT</span><span>Flutter</span></li>
+        <li data-halo><a href="#nodus" data-goto="1">Nodus</a><span>Notebook riset lokal</span><span>Rust, Tauri</span></li>
+        <li data-halo><a href="#bisindo" data-goto="2">bisindo-live</a><span>Isyarat BISINDO jadi suara</span><span>Python</span></li>
+        <li data-halo><a href="#tandur" data-goto="3">Tandur</a><span>Game farming tanpa engine (<a class="inline" href="https://github.com/excelyno/Tandur-Grafika-Computer-">kode</a>)</span><span>Python, OpenGL</span></li>
+        <li data-halo><a href="#tuntas" data-goto="4">tuntas-laporan</a><span>Aduan warga di peta</span><span>Laravel</span></li>
+        <li data-halo><span class="plain">Moco</span><span>Pembaca dokumen di perangkat</span><span>Flutter</span></li>
+        <li data-halo><span class="plain">Alur Kas IF25</span><span>Transparansi kas angkatan dari Google Sheet</span><span>Next.js</span></li>
+        <li data-halo><a href="https://github.com/excelyno/Wadulin">Wadul Gus E</a><span>Layanan pengaduan dengan SLA</span><span>Laravel, Leaflet</span></li>
+        <li data-halo><a href="https://github.com/excelyno/bunyikata-situs-pembelajaran-membaca-berbasis-structured-literacy-untuk-anak-disleksia">BunyiKata</a><span>Platform belajar membaca berbasis Structured Literacy untuk anak disleksia</span><span>Next.js 14</span></li>
+        <li data-halo><a href="https://github.com/excelyno/website-sorting-algorithm-visual">SortViz</a><span>Lima algoritma sorting dianimasikan, sinkron dengan highlight kode C++ di sebelahnya</span><span>Next.js</span></li>
+        <li data-halo><a href="https://github.com/excelyno/violet-world">IanthoSim</a><span>Simulasi bagaimana dunia terlihat bagi penyandang ianthinopsia, yang melihat semuanya dominan violet</span><span>JavaScript</span></li>
+        <li data-halo><a href="https://github.com/excelyno/web-agromesh">Agromesh</a><span>Rancang titik sensor IoT di lahan, lalu ekspor datasetnya untuk program C++: Kruskal MST dan BFS</span><span>TypeScript</span></li>
+        <li data-halo><a href="https://github.com/excelyno/website-ddl-dml-queri">Database Master</a><span>Belajar DDL, DML, dan query lewat modul bertahap dan terminal SQL di browser</span><span>HTML</span></li>
+        <li data-halo><a href="https://github.com/excelyno/web-belajar-struktur-data-array">Visualisasi Struktur Data</a><span>Array dijelaskan dari konsep sampai isi memori, lewat simulasi interaktif</span><span>Next.js</span></li>
+        <li data-halo><a href="https://github.com/excelyno/taskflow">TaskFlow</a><span>Pusat kendali tugas yang minimalis</span><span>React</span></li>
+        <li data-halo><a href="https://github.com/excelyno/RuangJujur">RuangJujur</a><span>Ruang aman untuk mahasiswa Gen Z: chat AI anonim, pelacak mood, dan refleksi diri</span><span>Laravel 13</span></li>
+        <li data-halo><a href="https://github.com/excelyno/RAG-ARCHITECTURE-OLLAMA">RAG Ollama</a><span>CI/CD sistem RAG: Docker, GitHub Actions, FastAPI, Elasticsearch</span><span>DevOps</span></li>
+        <li data-halo><a href="https://github.com/excelyno/smart-dashboard-agritech">Smart Farming Dashboard</a><span>Monitoring sensor dan kendali pompa, dengan simulator IoT</span><span>MERN</span></li>
+        <li data-halo><a href="https://github.com/excelyno/web-belajar-pelabelan-graf">Pelabelan Graf</a><span>Sembilan jenis pelabelan graf, kanvas interaktif</span><span>TypeScript</span></li>
+        <li data-halo><a href="https://github.com/excelyno/siakad-desa">SIAKAD Desa</a><span>Administrasi desa dan surat pengantar online</span><span>Next.js, Supabase</span></li>
+      </ul>
+    </section>
+
+    <div class="passage" id="lintasan">
+      <div class="flight-head">
+        <span class="flight-title ts-title" aria-hidden="true"></span>
+        <span class="flight-say" aria-hidden="true"></span>
+        <a href="#tur">Lewati tur</a>
+      </div>
+    </div>
+    <section class="tour" id="tur" aria-labelledby="h-tour">
+      <div class="tour-head">
+        <h2 class="ts-title" id="h-tour">Dari rak eksperimen</h2>
+        <p>Delapan proyek lain dari GitHub Excelyno.</p>
+        <div class="tour-nav"><button class="btn btn-small" type="button" data-tour-step="-1">Proyek sebelumnya</button><button class="btn btn-small" type="button" data-tour-step="1">Proyek berikutnya</button></div>
+      </div>
+      <div class="stage">
+        <div class="ring">
+        <article class="card" data-halo data-say="Ada gurita ungu di sini. Aku iri, tangannya delapan." aria-labelledby="t-bunyikata">
+          <div class="card-media"><img src="/shots/bunyikata.webp" alt="Tangkapan layar BunyiKata" width="960" height="600" loading="lazy" decoding="async" /></div>
+          <div class="card-text"><h3 id="t-bunyikata">BunyiKata</h3><p>Platform belajar membaca berbasis Structured Literacy untuk anak disleksia. Dibuat untuk hackathon NITRO UMP 2026.</p><p class="meta">Next.js 14 · Tailwind</p><p class="sr">Komentar Blop: Ada gurita ungu di sini. Aku iri, tangannya delapan.</p><p class="card-links"><a href="https://bunyikata-situs-pembelajaran-membac.vercel.app">Buka demo</a><a href="https://github.com/excelyno/bunyikata-situs-pembelajaran-membaca-berbasis-structured-literacy-untuk-anak-disleksia">Lihat kode</a></p></div>
+        </article>
+        <article class="card" data-halo data-say="Bubble sort. Lambat tapi setia, seperti aku." aria-labelledby="t-sortviz">
+          <div class="card-media"><img src="/shots/sortviz.webp" alt="Tangkapan layar SortViz" width="960" height="600" loading="lazy" decoding="async" /></div>
+          <div class="card-text"><h3 id="t-sortviz">SortViz</h3><p>Lima algoritma sorting dianimasikan, sinkron dengan highlight kode C++ di sebelahnya.</p><p class="meta">Next.js · Framer Motion · Zustand</p><p class="sr">Komentar Blop: Bubble sort. Lambat tapi setia, seperti aku.</p><p class="card-links"><a href="https://website-sorting-algorithm-visual.vercel.app">Buka demo</a><a href="https://github.com/excelyno/website-sorting-algorithm-visual">Lihat kode</a></p></div>
+        </article>
+        <article class="card" data-halo data-say="Di sini aku jadi ungu. Cocok juga." aria-labelledby="t-ianthosim">
+          <div class="card-media"><img src="/shots/ianthosim.webp" alt="Tangkapan layar IanthoSim" width="960" height="600" loading="lazy" decoding="async" /></div>
+          <div class="card-text"><h3 id="t-ianthosim">IanthoSim</h3><p>Simulasi bagaimana dunia terlihat bagi penyandang ianthinopsia, yang melihat semuanya dominan violet.</p><p class="meta">JavaScript</p><p class="sr">Komentar Blop: Di sini aku jadi ungu. Cocok juga.</p><p class="card-links"><a href="https://violet-world.vercel.app">Buka demo</a><a href="https://github.com/excelyno/violet-world">Lihat kode</a></p></div>
+        </article>
+        <article class="card" data-halo data-say="Titik-titik sensor. Kruskal pasti bahagia." aria-labelledby="t-agromesh">
+          <div class="card-media"><img src="/shots/agromesh.webp" alt="Tangkapan layar Agromesh" width="960" height="600" loading="lazy" decoding="async" /></div>
+          <div class="card-text"><h3 id="t-agromesh">Agromesh</h3><p>Rancang titik sensor IoT di lahan, lalu ekspor datasetnya untuk program C++: Kruskal MST dan BFS. Proyek akhir Algoritma Pemrograman.</p><p class="meta">TypeScript · C++</p><p class="sr">Komentar Blop: Titik-titik sensor. Kruskal pasti bahagia.</p><p class="card-links"><a href="https://web-agromesh.vercel.app">Buka demo</a><a href="https://github.com/excelyno/web-agromesh">Lihat kode</a></p></div>
+        </article>
+        <article class="card" data-halo data-say="Kata repo ini: belajar itu murah, yang mahal niatnya." aria-labelledby="t-ddl">
+          <div class="card-media"><img src="/shots/ddl.webp" alt="Tangkapan layar Database Master" width="960" height="600" loading="lazy" decoding="async" /></div>
+          <div class="card-text"><h3 id="t-ddl">Database Master</h3><p>Belajar DDL, DML, dan query lewat modul bertahap dan terminal SQL di browser.</p><p class="meta">HTML · JavaScript</p><p class="sr">Komentar Blop: Kata repo ini: belajar itu murah, yang mahal niatnya.</p><p class="card-links"><a href="https://website-ddl-dml-queri.vercel.app">Buka demo</a><a href="https://github.com/excelyno/website-ddl-dml-queri">Lihat kode</a></p></div>
+        </article>
+        <article class="card" data-halo data-say="Array itu gerbong kereta. Aku gerbong terakhir." aria-labelledby="t-array">
+          <div class="card-media"><img src="/shots/array.webp" alt="Tangkapan layar Visualisasi Struktur Data" width="960" height="600" loading="lazy" decoding="async" /></div>
+          <div class="card-text"><h3 id="t-array">Visualisasi Struktur Data</h3><p>Array dijelaskan dari konsep sampai isi memori, lewat simulasi interaktif.</p><p class="meta">Next.js · TypeScript</p><p class="sr">Komentar Blop: Array itu gerbong kereta. Aku gerbong terakhir.</p><p class="card-links"><a href="https://web-belajar-struktur-data-array.vercel.app">Buka demo</a><a href="https://github.com/excelyno/web-belajar-struktur-data-array">Lihat kode</a></p></div>
+        </article>
+        <article class="card" data-halo data-say="Pure focus. Aku langsung gagal fokus." aria-labelledby="t-taskflow">
+          <div class="card-media"><img src="/shots/taskflow.webp" alt="Tangkapan layar TaskFlow" width="960" height="600" loading="lazy" decoding="async" /></div>
+          <div class="card-text"><h3 id="t-taskflow">TaskFlow</h3><p>Pusat kendali tugas yang minimalis. Tanpa distraksi, katanya.</p><p class="meta">React · Vite</p><p class="sr">Komentar Blop: Pure focus. Aku langsung gagal fokus.</p><p class="card-links"><a href="https://taskflow-three-ruby.vercel.app">Buka demo</a><a href="https://github.com/excelyno/taskflow">Lihat kode</a></p></div>
+        </article>
+        <article class="card" data-halo data-say="Tempat curhat. Rahasiamu aman, aku tidak bisa bicara. Eh." aria-labelledby="t-ruangjujur">
+          <div class="card-media"><div class="card-type" aria-hidden="true">RuangJujur</div></div>
+          <div class="card-text"><h3 id="t-ruangjujur">RuangJujur</h3><p>Ruang aman untuk mahasiswa Gen Z: chat AI anonim, pelacak mood, dan refleksi diri.</p><p class="meta">Laravel 13</p><p class="sr">Komentar Blop: Tempat curhat. Rahasiamu aman, aku tidak bisa bicara. Eh.</p><p class="card-links"><a href="https://github.com/excelyno/RuangJujur">Lihat kode</a></p></div>
+        </article>
+        </div>
+        <div class="tour-floor" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="archive" id="arsip" aria-labelledby="h-archive">
+      <h2 class="ts-title" id="h-archive">104 repo publik. Sebagian serius, sebagian ikan.</h2>
+      <dl class="stats">
+        <div><dt>repo buatan sendiri</dt><dd class="ts-title"><span aria-hidden="true" data-count="104">104</span><span class="sr">104</span></dd></div>
+        <div><dt>punya demo live</dt><dd class="ts-title"><span aria-hidden="true" data-count="9">9</span><span class="sr">9</span></dd></div>
+        <div><dt>deskripsinya soal ikan atau hiu</dt><dd class="ts-title"><span aria-hidden="true" data-count="14">14</span><span class="sr">14</span></dd></div>
+      </dl>
+      <p class="langs">Bahasa terbanyak: JavaScript 22 · HTML 16 · Python 11 · TypeScript 7 · PHP 6 · C# 6.</p>
+      <div class="marquee" aria-hidden="true"><div class="marquee-row" data-row="0"></div><div class="marquee-row" data-row="1"></div></div>
+      <details class="all-descs">
+        <summary>Baca semua 78 deskripsi repo asli</summary>
+        <ul>
+          <li><a href="https://github.com/excelyno/Agromesh">Agromesh</a> <span>“project akhir algoritma pemrograman semester 2 informatika”</span></li>
+          <li><a href="https://github.com/excelyno/Aktivitas-github">Aktivitas-github</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/aplikasi-desa">aplikasi-desa</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/aplikasi-desa-hiu">aplikasi-desa-hiu</a> <span>“excel”</span></li>
+          <li><a href="https://github.com/excelyno/AppConsult">AppConsult</a> <span>“ikanhiu”</span></li>
+          <li><a href="https://github.com/excelyno/aws-ansible-github-action">aws-ansible-github-action</a> <span>“membuat otomatisasi untuk ec2”</span></li>
+          <li><a href="https://github.com/excelyno/aws-s3-github-action">aws-s3-github-action</a> <span>“aws-s3-github-action”</span></li>
+          <li><a href="https://github.com/excelyno/A_252410103035_UTS">A_252410103035_UTS</a> <span>“pweb”</span></li>
+          <li><a href="https://github.com/excelyno/A_3035_Excelyno_Magenta_B_remedi">A_3035_Excelyno_Magenta_B_remedi</a> <span>“remidi cuy”</span></li>
+          <li><a href="https://github.com/excelyno/backend-playground">backend-playground</a> <span>“idk what is this actually but i need to learn it”</span></li>
+          <li><a href="https://github.com/excelyno/belajar-basis-data">belajar-basis-data</a> <span>“we learn and conquer”</span></li>
+          <li><a href="https://github.com/excelyno/belajar-terraform">belajar-terraform</a> <span>“belajar terraform hand on lab google cloud platform”</span></li>
+          <li><a href="https://github.com/excelyno/belajarPHP">belajarPHP</a> <span>“kurang tahu”</span></li>
+          <li><a href="https://github.com/excelyno/BM25-calculation">BM25-calculation</a> <span>“bismillah”</span></li>
+          <li><a href="https://github.com/excelyno/bunyikata-situs-pembelajaran-membaca-berbasis-structured-literacy-untuk-anak-disleksia">bunyikata-situs-pembelajaran-membaca-berbasis-structured-literacy-untuk-anak-disleksia</a> <span>“hackathon NITRO UMP 2026”</span></li>
+          <li><a href="https://github.com/excelyno/Capstone-Project">Capstone-Project</a> <span>“create my &quot;Resume&quot;”</span></li>
+          <li><a href="https://github.com/excelyno/check-khodam">check-khodam</a> <span>“check khodam anda sekarang!”</span></li>
+          <li><a href="https://github.com/excelyno/competitive-programming">competitive-programming</a> <span>“learn about cpc”</span></li>
+          <li><a href="https://github.com/excelyno/css-generator">css-generator</a> <span>“css style generator”</span></li>
+          <li><a href="https://github.com/excelyno/CTF-WriteUp">CTF-WriteUp</a> <span>“i create it for fun and learn it more effectively. care full and stay curios”</span></li>
+          <li><a href="https://github.com/excelyno/docker-compose-generator">docker-compose-generator</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/excelyno.github.io">excelyno.github.io</a> <span>“portofolio excel”</span></li>
+          <li><a href="https://github.com/excelyno/face-tracking">face-tracking</a> <span>“kepala bro”</span></li>
+          <li><a href="https://github.com/excelyno/from-ERD-DBDIAGRAM-to-Laravel-Migrate-format">from-ERD-DBDIAGRAM-to-Laravel-Migrate-format</a> <span>“saya malas jadi saya buat ini”</span></li>
+          <li><a href="https://github.com/excelyno/FULLSTACK-MERN-template-eccomerce">FULLSTACK-MERN-template-eccomerce</a> <span>“template untuk aplikasi eccomerce dengan tech stack MERN”</span></li>
+          <li><a href="https://github.com/excelyno/functionalProgramming">functionalProgramming</a> <span>“gitudah”</span></li>
+          <li><a href="https://github.com/excelyno/GitOps-Class">GitOps-Class</a> <span>“Mari kita belajar Gitops”</span></li>
+          <li><a href="https://github.com/excelyno/hook">hook</a> <span>“hook the flag btw”</span></li>
+          <li><a href="https://github.com/excelyno/hook-flag">hook-flag</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/ikan-hitam">ikan-hitam</a> <span>“kita mencoba membuat aplikasi menggunakan node js”</span></li>
+          <li><a href="https://github.com/excelyno/ikan-hiu">ikan-hiu</a> <span>“mencoba membuat web aplication secara rill time”</span></li>
+          <li><a href="https://github.com/excelyno/invers-calc">invers-calc</a> <span>“ya gitu dah”</span></li>
+          <li><a href="https://github.com/excelyno/Jwt-node-js">Jwt-node-js</a> <span>“membuat aplikasi node js( berfokus pada jwt login form)”</span></li>
+          <li><a href="https://github.com/excelyno/kalkulator-Himpunan-duar">kalkulator-Himpunan-duar</a> <span>“ikan hiu dimakan jdi hiu”</span></li>
+          <li><a href="https://github.com/excelyno/Kalkulator-ikan">Kalkulator-ikan</a> <span>“Ini adalah kalkulator ikan yang bahkan anak sd bisa membuatnya”</span></li>
+          <li><a href="https://github.com/excelyno/kalkulator-invers">kalkulator-invers</a> <span>“ya gitu dah”</span></li>
+          <li><a href="https://github.com/excelyno/kalkulator-lingkaran">kalkulator-lingkaran</a> <span>“membuat aplikasi web kalkulator simple dengan javascript”</span></li>
+          <li><a href="https://github.com/excelyno/kalkulator-matriks">kalkulator-matriks</a> <span>“membuat kalkulator sederhana untuk matriks menggunakan py”</span></li>
+          <li><a href="https://github.com/excelyno/kalkulator-matriks-javascript">kalkulator-matriks-javascript</a> <span>“kalkulator yang lebih komplex”</span></li>
+          <li><a href="https://github.com/excelyno/KompasIdeologisIndonesia">KompasIdeologisIndonesia</a> <span>“web yang menjelaskan konsep pancasila”</span></li>
+          <li><a href="https://github.com/excelyno/lirik-lagu">lirik-lagu</a> <span>“gabut”</span></li>
+          <li><a href="https://github.com/excelyno/paiting-hand-tracking">paiting-hand-tracking</a> <span>“ikanhiu”</span></li>
+          <li><a href="https://github.com/excelyno/percobaanGameGrafkomPBO">percobaanGameGrafkomPBO</a> <span>“mencoba doang ini bang”</span></li>
+          <li><a href="https://github.com/excelyno/Performance-Monitoring">Performance-Monitoring</a> <span>“sedikit dari sedikit untuk memonitoring performance server anda”</span></li>
+          <li><a href="https://github.com/excelyno/portofolio">portofolio</a> <span>“portofolio excel”</span></li>
+          <li><a href="https://github.com/excelyno/prediksi-saham">prediksi-saham</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/project-apaannjir">project-apaannjir</a> <span>“mari kita lihat”</span></li>
+          <li><a href="https://github.com/excelyno/proto-1">proto-1</a> <span>“prototype 1 consult online”</span></li>
+          <li><a href="https://github.com/excelyno/prototype-1">prototype-1</a> <span>“proto for web online consult”</span></li>
+          <li><a href="https://github.com/excelyno/Pweb-UAS">Pweb-UAS</a> <span>“Kelompok :”</span></li>
+          <li><a href="https://github.com/excelyno/recruitment-app">recruitment-app</a> <span>“aplikasi rekrut”</span></li>
+          <li><a href="https://github.com/excelyno/RuangJujur">RuangJujur</a> <span>“sebuah web site untuk rehabilitas dan teman chat”</span></li>
+          <li><a href="https://github.com/excelyno/siakad-desa">siakad-desa</a> <span>“siakad desa typescript (next.js + typescript)”</span></li>
+          <li><a href="https://github.com/excelyno/Simple-Data-Dashboard">Simple-Data-Dashboard</a> <span>“Membuat simpel penampil data menggunakan python”</span></li>
+          <li><a href="https://github.com/excelyno/Simple-Docker-NodeJs">Simple-Docker-NodeJs</a> <span>“mendeploy aplikasi NodeJs menggunakan docker swarm”</span></li>
+          <li><a href="https://github.com/excelyno/simple-hand-tracking">simple-hand-tracking</a> <span>“simple”</span></li>
+          <li><a href="https://github.com/excelyno/Simple-Password-Generator">Simple-Password-Generator</a> <span>“Membuat aplikasi simple password generator”</span></li>
+          <li><a href="https://github.com/excelyno/simple-word-count">simple-word-count</a> <span>“Penghitung kata simpel”</span></li>
+          <li><a href="https://github.com/excelyno/skills-github-pages">skills-github-pages</a> <span>“My clone repository”</span></li>
+          <li><a href="https://github.com/excelyno/smart-dashboard-agritech">smart-dashboard-agritech</a> <span>“aplikasi monitoring guna pertanian cerdas”</span></li>
+          <li><a href="https://github.com/excelyno/SPL-Calculator">SPL-Calculator</a> <span>“hiu”</span></li>
+          <li><a href="https://github.com/excelyno/Tandur-Grafika-Computer-">Tandur-Grafika-Computer-</a> <span>“sok keren cuy, anjayyyyyyyyyyyyyyyyyyyyyyyyyyyyyy”</span></li>
+          <li><a href="https://github.com/excelyno/task-app-berbasis-MERN-Stack">task-app-berbasis-MERN-Stack</a> <span>“task app ini menggunakan MERN Stack”</span></li>
+          <li><a href="https://github.com/excelyno/testForPython">testForPython</a> <span>“testing doang”</span></li>
+          <li><a href="https://github.com/excelyno/testing">testing</a> <span>“test out”</span></li>
+          <li><a href="https://github.com/excelyno/testing-init-setup-github-windows">testing-init-setup-github-windows</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/To-Do-List">To-Do-List</a> <span>“aplikasi sederhana untuk to do list”</span></li>
+          <li><a href="https://github.com/excelyno/uts-Pweb">uts-Pweb</a> <span>“coba2 bang.”</span></li>
+          <li><a href="https://github.com/excelyno/web-agromesh">web-agromesh</a> <span>“gunakan web site ini untuk generate data yang diperlukan agromesh”</span></li>
+          <li><a href="https://github.com/excelyno/web-belajar-pelabelan-graf">web-belajar-pelabelan-graf</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/web-belajar-struktur-data-array">web-belajar-struktur-data-array</a> <span>“smoga berguna bg”</span></li>
+          <li><a href="https://github.com/excelyno/web-gatau-buat-apa">web-gatau-buat-apa</a> <span>“hewhhwehehwew”</span></li>
+          <li><a href="https://github.com/excelyno/web-islam">web-islam</a> <span>“tugas kuliah?”</span></li>
+          <li><a href="https://github.com/excelyno/web-percobaan-agromash">web-percobaan-agromash</a> <span>“kurang lebih seperti itu”</span></li>
+          <li><a href="https://github.com/excelyno/website">website</a> <span>“ikan”</span></li>
+          <li><a href="https://github.com/excelyno/website-ddl-dml-queri">website-ddl-dml-queri</a> <span>“belajar itu murah. yg mahal niatnya”</span></li>
+          <li><a href="https://github.com/excelyno/website-sorting-algorithm-visual">website-sorting-algorithm-visual</a> <span>“ikanhiu”</span></li>
+          <li><a href="https://github.com/excelyno/write-up-gajelas-picoctf">write-up-gajelas-picoctf</a> <span>“ya saya gajelas wkkwkwkw”</span></li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="role" id="tentang" aria-labelledby="h-role">
+      <h2 class="ts-title" id="h-role">Aku Excelyno Magenta.</h2>
+      <p class="about" data-about aria-hidden="true">Aku menulis kode supaya laptop kentangku merasa dibutuhkan.</p>
+      <p class="sr" aria-live="polite" data-about-live>Aku menulis kode supaya laptop kentangku merasa dibutuhkan.</p>
+      <button class="btn btn-small" type="button" data-about-next>Ganti kalimat</button>
+      <div class="role-cols">
+        <p>Aku kuliah Informatika di Jember. Di luar kelas, aku suka ngulik DevOps, dari bikin image Docker sampai mengotomatiskan rilis lewat GitHub Actions.</p>
+        <p>Yang paling kusuka: membuat sesuatu jalan di perangkat yang mestinya tidak kuat.</p>
+      </div>
+    </section>
+
+    <section class="lab" id="lab" aria-labelledby="h-lab">
+      <h2 class="ts-title" id="h-lab">Lab nonsense</h2>
+      <p class="lab-lede">Tiga mainan yang tidak berguna sama sekali.</p>
+
+      <div class="toy">
+        <h3>Speedometer scroll</h3>
+        <p class="speed"><span class="ts-title" data-speed-num>0</span> px/detik</p>
+        <p data-speed-label>diam. kamu baik-baik saja?</p>
+      </div>
+
+      <div class="toy">
+        <h3>Gravitasi</h3>
+        <p>Matikan gravitasi dan lihat halaman ini menyerah. Tekan Esc untuk memperbaiki semesta.</p>
+        <button class="btn" type="button" data-gravity aria-pressed="false">Matikan gravitasi</button>
+      </div>
+
+      <div class="toy">
+        <h3>Tombol yang tidak mau ditekan</h3>
+        <p data-dodge-msg>Coba tekan. Dia akan kabur.</p>
+        <div class="dodge-zone"><button class="btn btn-solid" type="button" data-dodge>Jangan ditekan</button></div>
+      </div>
+    </section>
+
+    <section class="contact" id="kontak" aria-labelledby="h-contact">
+      <h2 class="ts-title" id="h-contact">Mau ngobrol soal kode, bug aneh, atau Blop?</h2>
+      <p class="contact-links">
+        <a class="big-link" href="mailto:excellentqweee@gmail.com" data-magnet>excellentqweee@gmail.com</a>
+        <a class="big-link" href="https://github.com/excelyno" rel="me" data-magnet>github.com/excelyno</a>
+      </p>
+    </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <p>Dibuat dengan Three.js, GSAP, Lenis, Motion, dan Vite. Font Bricolage Grotesque dan Figtree, lisensi SIL OFL.</p>
+    <a href="#atas">Kembali ke atas ↑</a>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

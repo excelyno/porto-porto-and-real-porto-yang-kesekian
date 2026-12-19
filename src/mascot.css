@@ -1,0 +1,7 @@
+@media (max-width: 760px) {
+  .opening .pair { row-gap: .75rem; }
+  .opening .seam { width: min(78vw, 13rem); }
+}
+#blob { will-change: transform; }
+#blob #blob-halo { fill: none; }
+#bubble { max-width: min(17rem, calc(100vw - 2rem)); }

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.taste-skill/
+*.log
+.DS_Store
+.vercel
+docs/
+anti-slop/
